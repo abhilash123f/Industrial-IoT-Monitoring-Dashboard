@@ -1,0 +1,12 @@
+{
+  "name": "mqtt-broker",
+  "version": "1.0.0",
+  "description": "Local MQTT broker",
+  "main": "broker.js",
+  "scripts": {
+    "start": "node broker.js"
+  },
+  "dependencies": {
+    "aedes": "^0.46.3"
+  }
+}

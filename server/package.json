@@ -1,0 +1,12 @@
+{
+  "name": "iot-monitoring-server",
+  "version": "1.0.0",
+  "description": "MQTT subscriber and data logger for industrial IoT sensors",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mqtt": "^4.3.7"
+  }
+}

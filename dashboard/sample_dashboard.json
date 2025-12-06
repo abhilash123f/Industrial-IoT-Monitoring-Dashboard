@@ -1,0 +1,43 @@
+{
+  "dashboard": {
+    "title": "Industrial IoT Monitoring",
+    "panels": [
+      {
+        "id": 1,
+        "title": "Temperature",
+        "type": "graph",
+        "targets": [
+          {
+            "refId": "A",
+            "datasource": "CSV",
+            "query": "SELECT timestamp, value WHERE sensor='temp'"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Pressure",
+        "type": "graph",
+        "targets": [
+          {
+            "refId": "B",
+            "datasource": "CSV",
+            "query": "SELECT timestamp, value WHERE sensor='pressure'"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Vibration",
+        "type": "graph",
+        "targets": [
+          {
+            "refId": "C",
+            "datasource": "CSV",
+            "query": "SELECT timestamp, value WHERE sensor='vibration'"
+          }
+        ]
+      }
+    ]
+  }
+}

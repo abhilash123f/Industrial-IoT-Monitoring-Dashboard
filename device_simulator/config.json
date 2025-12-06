@@ -1,0 +1,10 @@
+{
+  "broker": "localhost",
+  "port": 1883,
+  "topics": [
+    "plant/temp",
+    "plant/pressure",
+    "plant/vibration"
+  ],
+  "publish_interval": 1
+}
